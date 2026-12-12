@@ -27,7 +27,7 @@ The application includes eight simulated fixtures inspired by Indian basketball 
 
 | Layer | Technologies |
 | --- | --- |
-| Frontend | React, TypeScript, Tailwind CSS, Motion |
+| Frontend | React, TypeScript, Tailwind CSS |
 | 3D rendering | Three.js, WebGL |
 | Backend | Node.js, Express.js |
 | Database | MongoDB, Mongoose |
